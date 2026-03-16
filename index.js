@@ -46,7 +46,7 @@ function generateSensorData() {
         fuelLevel: Math.floor(Math.random() * 100), // 0–100 %
         latitude: (12.90 + Math.random() * 0.1).toFixed(6),
         longitude: (77.50 + Math.random() * 0.1).toFixed(6),
-        engineTemp: (70 + Math.random() * 30).toFixed(2), // 70–100 °C
+        engineTemp: Math.floor(70 + Math.random() * 30),
         timestamp: moment().utc().format()
     };
 }
